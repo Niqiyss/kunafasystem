@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="KunafaDelights.vcxproj" Id="4d1989b1-6a6f-42fa-8560-e105d1c42609" />
+</Solution>
